@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://raw.githubusercontent.com/Bibarud/pitchseal/main/web/assets/pitchseal-mark.png" height="14"/> [PitchSeal](https://github.com/Bibarud/pitchseal) - Open-source, self-hosted Rust (Axum + SQLite WAL) alternative to PandaDoc and Qwilr with interactive web proposals, SHA-256 e-signatures, client onboarding, and a native JSON-RPC 2.0 `/mcp` server.
 
 
 <br />
